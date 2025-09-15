@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis Finanzas</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>⭐ Mis Finanzas ⭐</h1>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Agregar movimiento</h2>
+      <input type="text" id="descripcion" placeholder="Descripción">
+      <input type="text" id="monto" placeholder="Monto en COP">
+      <select id="tipo">
+        <option value="ingreso">Ingreso</option>
+        <option value="gasto">Gasto</option>
+      </select>
+      <button id="agregar">Agregar</button>
+    </section>
+
+    <section class="card resumen">
+      <h2>Resumen</h2>
+      <p id="frase"></p>
+      <p><strong>Ingresos:</strong> <span id="ingresos">0</span></p>
+      <p><strong>Gastos:</strong> <span id="gastos">0</span></p>
+      <p><strong>Balance:</strong> <span id="balance">0</span></p>
+      <button onclick="window.print()">🖨 Imprimir</button>
+    </section>
+
+    <section class="card">
+      <h2>Historial</h2>
+      <ul id="historial"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p id="frase-footer"></p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
